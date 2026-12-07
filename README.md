@@ -1,7 +1,6 @@
 # TP 2 : Câblage réseau (Cisco Packet Tracer)
 
 - **Module :** Travaux Pratiques de Réseaux et Protocoles
-- **Établissement :** IFAG Higher Institute (2ème année LMI)
 - **Outil :** Cisco Packet Tracer 8.2.2
 - **Fichier de simulation :** [`TP2.pkt`](TP2.pkt)
 
